@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+  background-color: rgb(134, 235, 83);
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 15%;
+  height: auto; /* only for demonstration, should be removed */
+  background: rgb(169, 238, 135);
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: auto; /* only for demonstration, should be removed */
+}
+
+.formcontainer{
+  border: 1px solid black;
+  border-radius: 15px;
+  padding: 2%;
+  background-color: #e4e2e2;
+}
+.major{
+  border: 1px solid black;
+  padding: 2%;
+  background-color: #eef0e5;
+  border-radius: 15px;
+}
+.personalinfo{
+  border: 1px solid black;
+  padding: 2%;
+  background-color: #eef0e5;
+  border-radius: 15px;
+}
+.contactinfo{
+  border: 1px solid black;
+  padding: 2%;
+  background-color: #eef0e5;
+  border-radius: 15px;
+}
+.studyinfo{
+  border: 1px solid black;
+  padding: 2%;
+  background-color: #eef0e5;
+  border-radius: 15px;
+}
+input[ type="text"],[ type="tel"],[ type="email"],[ type="date"],[ type="number"]{
+  width: 100%;
+}
+.buttons{
+  margin: 3%;
+  text-align: center;
+}
+input[ type="reset"],[ type="submit"]{
+  border-radius: 10px;
+  width: 150px;
+  height: 40px;
+}
+input[ type="reset"]{
+  background-color: lightgray;
+}
+input[ type="submit"]{
+  background-color: rgb(134, 235, 83);
+}
+
+
+section{
+  display: flex;
+  align-items: stretch;
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: rgb(134, 235, 83);
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
